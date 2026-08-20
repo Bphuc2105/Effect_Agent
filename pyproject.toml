@@ -1,0 +1,22 @@
+[project]
+name = "effect-agent"
+version = "0.1.0"
+description = "Giám sát React effect bằng AST + chấm điểm dynamic component + auto-fix kèm diff/patch"
+readme = "README.md"
+authors = [
+    { name = "Bphuc2105", email = "dinhbaophuc2004@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "rich>=15.0.0",
+    "tree-sitter>=0.26.0",
+    "tree-sitter-javascript>=0.25.0",
+    "tree-sitter-typescript>=0.23.2",
+]
+
+[project.scripts]
+effect-agent = "effect_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
